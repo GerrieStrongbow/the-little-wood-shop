@@ -1,13 +1,10 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
 ## Commands
 
 ```bash
 npm run dev      # Start development server with Turbopack
 npm run build    # Production build (static export)
-npm run start    # Serve production build locally
 npm run lint     # Run ESLint
 ```
 
